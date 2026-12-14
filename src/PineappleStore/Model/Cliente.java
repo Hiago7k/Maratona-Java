@@ -8,8 +8,17 @@ public class Cliente {
     // historico de pedidos
 
 
-    public Cliente(int id, String nome, double saldo) {
-        this.id = id;
+    public Cliente(String nome, double saldo) {
+        if (nome == null || nome.isEmpty()){
+            throw new IllegalArgumentException("Erro nome inválido!");
+        }
+
+        if (saldo < 0){
+            throw new IllegalArgumentException("Erro saldo não pode ser negátivo");
+        }
+
+
+        this.id = ++Incremento;
         this.nome = nome;
         this.saldo = saldo;
     }
