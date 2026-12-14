@@ -1,5 +1,7 @@
 package PineappleStore;
 
+import java.util.InputMismatchException;
+import java.util.MissingFormatArgumentException;
 import java.util.Scanner;
 
 public class Menu {
@@ -10,7 +12,7 @@ public class Menu {
     public void start() {
 
         do {
-            try {
+            try{
                 exibeMenu();
 
                 switch (opcao) {
@@ -50,9 +52,13 @@ public class Menu {
                     case 0:
                         System.out.printf("Até logo%n");
                         break;
+                    default:
+                        System.out.printf("Por gentileza digite uma opção valida%n");
+                        break;
                 }
-            } catch (Exception e) {
-                System.out.printf("Ops, %s%n", e.getMessage());
+            } catch (InputMismatchException e) {
+                System.out.printf("Ops ocorreu algum problema, %s%n", e.getMessage());
+                teclado.nextLine();
             }
 
         } while (opcao != 0);
