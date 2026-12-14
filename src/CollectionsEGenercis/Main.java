@@ -13,6 +13,8 @@ public class Main {
         // Array List
         List<Integer> lista02 = new ArrayList<>();
 
+        // Lista Generica
+        List<Object> listaGenericas = new ArrayList<>();
 
     }
 }
