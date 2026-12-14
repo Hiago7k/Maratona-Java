@@ -4,13 +4,18 @@ public class Cliente {
     private static int Incremento;
     private int id;
     private String nome;
+    private String email;
     private double saldo;
     // historico de pedidos
 
 
-    public Cliente(String nome, double saldo) {
+    public Cliente(String nome, String email, double saldo) {
         if (nome == null || nome.isEmpty()){
             throw new IllegalArgumentException("Erro nome inválido!");
+        }
+
+        if (email == null || email.isEmpty()){
+            throw new IllegalArgumentException("Erro email inválido!");
         }
 
         if (saldo < 0){
@@ -20,6 +25,7 @@ public class Cliente {
 
         this.id = ++Incremento;
         this.nome = nome;
+        this.email = email;
         this.saldo = saldo;
     }
 
@@ -39,11 +45,16 @@ public class Cliente {
         return saldo;
     }
 
+    public String getEmail() {
+        return email;
+    }
+
     @Override
     public String toString() {
-        return String.format("ID %d | %s | saldo R$ %.2f%n",
+        return String.format("ID %d | %s | email %s |saldo R$ %.2f%n",
                 this.getId(),
                 this.getNome(),
+                this.email,
                 this.getSaldo());
     }
 }
