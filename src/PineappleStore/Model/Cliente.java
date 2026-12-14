@@ -29,6 +29,15 @@ public class Cliente {
         this.saldo = saldo;
     }
 
+    public void adicionarSaldo(double valor){
+        if (valor <= 0){
+            throw  new IllegalArgumentException("saldo não pode ser negativo!");
+        }
+
+        this.saldo += valor;
+
+    }
+
     public static int getIncremento() {
         return Incremento;
     }
