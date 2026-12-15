@@ -63,7 +63,6 @@ public class Menu {
 
         } while (opcao != 0);
 
-
     }
 
     public void exibeMenu() {

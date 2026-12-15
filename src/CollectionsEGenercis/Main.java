@@ -1,8 +1,6 @@
 package CollectionsEGenercis;
 
-import java.util.ArrayList;
-import java.util.LinkedList;
-import java.util.List;
+import java.util.*;
 
 public class Main {
     static void main() {
@@ -16,5 +14,11 @@ public class Main {
         // Lista Generica
         List<Object> listaGenericas = new ArrayList<>();
 
+        // hash Map
+        //<k, v> key e value
+        Map<Integer, String> listaDeCompras = new HashMap<>();
+        listaDeCompras.put(1, "Arroz");
+        listaDeCompras.put(2, "Feijão");
+        listaDeCompras.put(3, "Carne");
     }
 }
