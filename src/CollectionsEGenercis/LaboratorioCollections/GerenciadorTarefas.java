@@ -30,6 +30,7 @@ public class GerenciadorTarefas {
         }
     }
 
+
     public void listarTarefas() {
         int quantidadetotalTarefas = 0;
 
@@ -55,12 +56,7 @@ public class GerenciadorTarefas {
     }
 
     public boolean verificarTarefaExiste(String tarefa) {
-        for (String t : tarefas) {
-            if (tarefa.equals(t)) {
-                return true;
-            }
-        }
-        return false;
+        return tarefas.contains(tarefa);
     }
 
 }

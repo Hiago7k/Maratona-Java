@@ -12,6 +12,8 @@ public class List01 {
         gT.removerTarefa("Estudar POO");
        // gT.listarTarefas();
         gT.buscarTarefaIndice(1);
-        gT.listarTarefas();
+      //  gT.listarTarefas();
+
+        System.out.println(gT.verificarTarefaExiste("Estudar Java"));
     }
 }
