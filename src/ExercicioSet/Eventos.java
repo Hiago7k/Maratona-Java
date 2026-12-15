@@ -7,6 +7,9 @@ public class Eventos {
     private LinkedHashSet<String> eventoB = new LinkedHashSet();
 
     private LinkedHashSet<String> intersecao = new LinkedHashSet();
+    private LinkedHashSet<String> uniao = new LinkedHashSet();
+    private LinkedHashSet<String> exclusiveA = new LinkedHashSet();
+    private LinkedHashSet<String> exclusiveB = new LinkedHashSet();
 
 
     public void adicionarPessoaEventoA(String pessoa) {
@@ -34,16 +37,42 @@ public class Eventos {
     }
 
 
-    public void intersecao(){
+    public void intersecao() {
         intersecao.addAll(eventoA);
         intersecao.retainAll(eventoB);
 
-        for (String s : intersecao){
+        for (String s : intersecao) {
+            System.out.printf("%s%n", s);
+        }
+    }
+
+    public void uniao() {
+        uniao.addAll(eventoA);
+        uniao.addAll(eventoB);
+
+        for (String s : uniao) {
+            System.out.printf("%s%n", s);
+        }
+    }
+
+    public void exclusivoA() {
+        exclusiveA.addAll(eventoA);
+        exclusiveA.removeAll(eventoB);
+
+        for (String s : exclusiveA) {
+            System.out.printf("%s%n", s);
+        }
+    }
+
+    public void exclusivoB() {
+        exclusiveB.addAll(eventoB);
+        exclusiveB.removeAll(eventoA);
+
+        for (String s : exclusiveB) {
             System.out.printf("%s%n", s);
         }
 
     }
-
 
 
 }
