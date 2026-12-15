@@ -1,4 +1,4 @@
-package CollectionsEGenercis.LaboratorioCollections;
+package ExercicioListas;
 
 public class List01 {
     static void main() {

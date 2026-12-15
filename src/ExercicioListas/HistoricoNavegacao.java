@@ -1,4 +1,4 @@
-package CollectionsEGenercis;
+package ExercicioListas;
 
 import java.util.LinkedList;
 import java.util.List;

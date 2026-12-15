@@ -1,6 +1,4 @@
-package CollectionsEGenercis.LaboratorioCollections;
-
-import CollectionsEGenercis.HistoricoNavegacao;
+package ExercicioListas;
 
 public class List02 {
     static void main() {
@@ -9,7 +7,6 @@ public class List02 {
         historico.visitar("Youtube");
         historico.visitar("Github");
 
-
         historico.voltarPaginaAnterior();
         historico.voltarPaginaAnterior();
 
@@ -17,8 +14,8 @@ public class List02 {
         historico.avancarPagina();
         historico.avancarPagina();
 
-
-       historico.exibirPaginaAtual();
+        historico.visitar("oracle");
+        historico.exibirPaginaAtual();
 
     }
 }
