@@ -9,12 +9,16 @@ public class List02 {
         historico.visitar("Youtube");
         historico.visitar("Github");
 
+
         historico.voltarPaginaAnterior();
         historico.voltarPaginaAnterior();
+
+
+        historico.avancarPagina();
         historico.avancarPagina();
 
 
-        historico.exibirPaginaAtual();
+       historico.exibirPaginaAtual();
 
     }
 }

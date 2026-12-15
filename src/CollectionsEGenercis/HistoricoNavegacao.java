@@ -12,17 +12,19 @@ public class HistoricoNavegacao {
     }
 
     public void exibirPaginaAtual() {
+        if (paginasVisitas.isEmpty()){
+            return;
+        }
         System.out.println(paginasVisitas.getLast());
     }
 
 
     public void voltarPaginaAnterior() {
-        if (paginasVisitas.size() == 0) {
+        if (paginasVisitas.size() == 1) {
             System.out.printf("Erro está na primeira página%n");
             return;
         }
 
-        int paginaAtual = paginasVisitas.size();
         historico.add(paginasVisitas.getLast());
         paginasVisitas.removeLast();
 
@@ -35,6 +37,7 @@ public class HistoricoNavegacao {
         }
 
         paginasVisitas.add(historico.getLast());
+        historico.removeLast();
         System.out.printf("Página atual %s%n", paginasVisitas.getLast());
 
     }
