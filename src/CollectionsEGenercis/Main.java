@@ -1,9 +1,23 @@
 package CollectionsEGenercis;
 
+import java.io.IOException;
 import java.util.*;
 
 public class Main {
     static void main() {
+
+
+        try {
+            int numero = 10 / 0;
+            // a exceção não condiz com o catch
+            // no entanto o finally é executado mesmo assim
+            // depois o programa morre
+        }catch (StackOverflowError e){
+            System.out.printf("Erro%s");
+        }finally {
+            System.out.printf("Continua%n");
+        }
+
 
         // Lista Encadeada
         List<Integer> lista = new LinkedList<>();
